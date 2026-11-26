@@ -7,7 +7,7 @@ Applied Pattern Recognition final project evaluating Cost-Sensitive $L_2$ Logist
 
 ## Repository Contents
 - `full_code.ipynb` — Complete Jupyter Notebook (preprocessing, 5-fold stratified CV, PCA, custom cost-sensitive models, threshold sweeps, and EOD fairness audit)
-- `project_report.pdf` — Final 4-page IEEE conference report
+- `PR_Project_report.pdf` — Final 4-page IEEE conference report
 - `presentation_slides.pdf` — presentation slide deck
 - `brfss2023_clean.csv.zip` — Cleaned 31-predictor cohort ($N = 431,849$)
 
